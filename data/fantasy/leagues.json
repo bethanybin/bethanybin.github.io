@@ -1,7 +1,7 @@
 {
   "leagues": [
     {
-      "lastSuccessfulSync": "2026-12-06T20:36:19Z",
+      "lastSuccessfulSync": "2026-12-07T08:21:32Z",
       "league": {
         "id": "57fwz0glmsdsmwx1",
         "name": "StephBetter Dynasty League",
@@ -13,10 +13,10 @@
         "id": "kc508py0msdsmwzh",
         "name": "The Bounce Passers",
         "record": {
-          "losses": 65,
-          "rank": 13,
+          "losses": 79,
+          "rank": 14,
           "ties": 1,
-          "wins": 42
+          "wins": 46
         },
         "roster": [
           {
@@ -264,7 +264,7 @@
       }
     },
     {
-      "lastSuccessfulSync": "2026-12-06T20:36:19Z",
+      "lastSuccessfulSync": "2026-12-07T08:21:32Z",
       "league": {
         "id": "2qe3cztxmo7x0voa",
         "name": "The Hall of Fame",
@@ -276,10 +276,10 @@
         "id": "mi5afwp5mo7x0voo",
         "name": "Troy Bolton",
         "record": {
-          "losses": 33,
+          "losses": 38,
           "rank": 12,
-          "ties": 1,
-          "wins": 11
+          "ties": 2,
+          "wins": 14
         },
         "roster": [
           {
@@ -432,7 +432,7 @@
             "nbaTeam": "NO",
             "position": "PF",
             "status": {
-              "dayToDay": false,
+              "dayToDay": true,
               "injuredReserve": false,
               "out": false,
               "suspended": false
@@ -455,7 +455,7 @@
       }
     },
     {
-      "lastSuccessfulSync": "2026-12-06T20:36:19Z",
+      "lastSuccessfulSync": "2026-12-07T08:21:32Z",
       "league": {
         "id": "jjv4bihwmouag1p7",
         "name": "RR16 Pau Gasol Division",
@@ -467,7 +467,7 @@
         "id": "vxhm3l5zmouag1pg",
         "name": "The Bounce Passers",
         "record": {
-          "losses": 11,
+          "losses": 13,
           "rank": 15,
           "ties": 0,
           "wins": 1
@@ -718,7 +718,7 @@
       }
     },
     {
-      "lastSuccessfulSync": "2026-12-06T20:36:19Z",
+      "lastSuccessfulSync": "2026-12-07T08:21:32Z",
       "league": {
         "id": "rzxjb17qmp0md8ac",
         "name": "FBI DYNASTY OG MELBOURNE",
@@ -731,7 +731,7 @@
         "name": "The Bounce Passers",
         "record": {
           "losses": 35,
-          "rank": 14,
+          "rank": 15,
           "ties": 0,
           "wins": 13
         },
@@ -957,7 +957,7 @@
       }
     },
     {
-      "lastSuccessfulSync": "2026-12-06T20:36:19Z",
+      "lastSuccessfulSync": "2026-12-07T08:21:32Z",
       "league": {
         "id": "a1m0ij55molu2hi5",
         "name": "FBI Dynasty - Sabonis",
@@ -969,10 +969,10 @@
         "id": "fu2xgyaymolu2hij",
         "name": "The Bounce Passers",
         "record": {
-          "losses": 33,
-          "rank": 19,
+          "losses": 39,
+          "rank": 18,
           "ties": 0,
-          "wins": 21
+          "wins": 24
         },
         "roster": [
           {
@@ -1149,9 +1149,9 @@
             "nbaTeam": "OKC",
             "position": "PF",
             "status": {
-              "dayToDay": false,
+              "dayToDay": true,
               "injuredReserve": false,
-              "out": true,
+              "out": false,
               "suspended": false
             }
           },
