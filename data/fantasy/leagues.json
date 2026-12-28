@@ -1,7 +1,7 @@
 {
   "leagues": [
     {
-      "lastSuccessfulSync": "2026-12-27T22:21:12Z",
+      "lastSuccessfulSync": "2026-12-28T06:45:28Z",
       "league": {
         "id": "57fwz0glmsdsmwx1",
         "name": "StephBetter Dynasty League",
@@ -13,10 +13,10 @@
         "id": "kc508py0msdsmwzh",
         "name": "The Bounce Passers",
         "record": {
-          "losses": 106,
+          "losses": 117,
           "rank": 14,
-          "ties": 1,
-          "wins": 55
+          "ties": 2,
+          "wins": 61
         },
         "roster": [
           {
@@ -193,9 +193,9 @@
             "nbaTeam": "LAC",
             "position": "SF",
             "status": {
-              "dayToDay": true,
+              "dayToDay": false,
               "injuredReserve": false,
-              "out": false,
+              "out": true,
               "suspended": false
             }
           },
@@ -264,7 +264,7 @@
       }
     },
     {
-      "lastSuccessfulSync": "2026-12-27T22:21:12Z",
+      "lastSuccessfulSync": "2026-12-28T06:45:28Z",
       "league": {
         "id": "2qe3cztxmo7x0voa",
         "name": "The Hall of Fame",
@@ -276,10 +276,10 @@
         "id": "mi5afwp5mo7x0voo",
         "name": "Troy Bolton",
         "record": {
-          "losses": 51,
+          "losses": 57,
           "rank": 12,
           "ties": 2,
-          "wins": 19
+          "wins": 22
         },
         "roster": [
           {
@@ -455,7 +455,7 @@
       }
     },
     {
-      "lastSuccessfulSync": "2026-12-27T22:21:12Z",
+      "lastSuccessfulSync": "2026-12-28T06:45:28Z",
       "league": {
         "id": "jjv4bihwmouag1p7",
         "name": "RR16 Pau Gasol Division",
@@ -467,10 +467,10 @@
         "id": "vxhm3l5zmouag1pg",
         "name": "The Bounce Passers",
         "record": {
-          "losses": 17,
+          "losses": 18,
           "rank": 15,
           "ties": 0,
-          "wins": 1
+          "wins": 2
         },
         "roster": [
           {
@@ -501,18 +501,6 @@
             "group": "active",
             "name": "Javonte Green",
             "nbaTeam": "DET",
-            "position": "SG",
-            "status": {
-              "dayToDay": false,
-              "injuredReserve": false,
-              "out": false,
-              "suspended": false
-            }
-          },
-          {
-            "group": "active",
-            "name": "Dylan Harper",
-            "nbaTeam": "SA",
             "position": "SG",
             "status": {
               "dayToDay": false,
@@ -559,23 +547,11 @@
           },
           {
             "group": "active",
-            "name": "Corey Kispert",
-            "nbaTeam": "ATL",
-            "position": "PF",
-            "status": {
-              "dayToDay": false,
-              "injuredReserve": false,
-              "out": true,
-              "suspended": false
-            }
-          },
-          {
-            "group": "active",
             "name": "Donovan Clingan",
             "nbaTeam": "POR",
             "position": "C",
             "status": {
-              "dayToDay": false,
+              "dayToDay": true,
               "injuredReserve": false,
               "out": false,
               "suspended": false
@@ -583,8 +559,8 @@
           },
           {
             "group": "active",
-            "name": "Reed Sheppard",
-            "nbaTeam": "HOU",
+            "name": "Cooper Flagg",
+            "nbaTeam": "DAL",
             "position": "Flx",
             "status": {
               "dayToDay": false,
@@ -619,6 +595,30 @@
           },
           {
             "group": "bench",
+            "name": "Reed Sheppard",
+            "nbaTeam": "HOU",
+            "position": "Flx",
+            "status": {
+              "dayToDay": false,
+              "injuredReserve": false,
+              "out": false,
+              "suspended": false
+            }
+          },
+          {
+            "group": "bench",
+            "name": "Dylan Harper",
+            "nbaTeam": "SA",
+            "position": "SG",
+            "status": {
+              "dayToDay": false,
+              "injuredReserve": false,
+              "out": false,
+              "suspended": false
+            }
+          },
+          {
+            "group": "bench",
             "name": "Will Richard",
             "nbaTeam": "GS",
             "position": "SG",
@@ -631,13 +631,13 @@
           },
           {
             "group": "bench",
-            "name": "Cooper Flagg",
-            "nbaTeam": "DAL",
-            "position": "Flx",
+            "name": "Corey Kispert",
+            "nbaTeam": "ATL",
+            "position": "SF",
             "status": {
               "dayToDay": false,
               "injuredReserve": false,
-              "out": false,
+              "out": true,
               "suspended": false
             }
           },
@@ -718,7 +718,7 @@
       }
     },
     {
-      "lastSuccessfulSync": "2026-12-27T22:21:12Z",
+      "lastSuccessfulSync": "2026-12-28T06:45:28Z",
       "league": {
         "id": "rzxjb17qmp0md8ac",
         "name": "FBI DYNASTY OG MELBOURNE",
@@ -730,8 +730,8 @@
         "id": "8ybzxr7pmp0md8ar",
         "name": "The Bounce Passers",
         "record": {
-          "losses": 50,
-          "rank": 16,
+          "losses": 58,
+          "rank": 17,
           "ties": 0,
           "wins": 14
         },
@@ -957,7 +957,7 @@
       }
     },
     {
-      "lastSuccessfulSync": "2026-12-27T22:21:12Z",
+      "lastSuccessfulSync": "2026-12-28T06:45:28Z",
       "league": {
         "id": "a1m0ij55molu2hi5",
         "name": "FBI Dynasty - Sabonis",
@@ -969,10 +969,10 @@
         "id": "fu2xgyaymolu2hij",
         "name": "The Bounce Passers",
         "record": {
-          "losses": 55,
+          "losses": 63,
           "rank": 19,
           "ties": 0,
-          "wins": 26
+          "wins": 27
         },
         "roster": [
           {
@@ -1005,9 +1005,9 @@
             "nbaTeam": "MEM",
             "position": "SF",
             "status": {
-              "dayToDay": true,
+              "dayToDay": false,
               "injuredReserve": false,
-              "out": false,
+              "out": true,
               "suspended": false
             }
           },
@@ -1149,9 +1149,9 @@
             "nbaTeam": "OKC",
             "position": "PF",
             "status": {
-              "dayToDay": false,
+              "dayToDay": true,
               "injuredReserve": false,
-              "out": true,
+              "out": false,
               "suspended": false
             }
           },
