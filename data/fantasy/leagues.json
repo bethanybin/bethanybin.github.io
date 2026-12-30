@@ -1,7 +1,7 @@
 {
   "leagues": [
     {
-      "lastSuccessfulSync": "2026-12-29T20:01:12Z",
+      "lastSuccessfulSync": "2026-12-30T06:38:07Z",
       "league": {
         "id": "57fwz0glmsdsmwx1",
         "name": "StephBetter Dynasty League",
@@ -73,9 +73,9 @@
             "nbaTeam": "ORL",
             "position": "PF",
             "status": {
-              "dayToDay": false,
+              "dayToDay": true,
               "injuredReserve": false,
-              "out": true,
+              "out": false,
               "suspended": false
             }
           },
@@ -193,7 +193,7 @@
             "nbaTeam": "LAC",
             "position": "SF",
             "status": {
-              "dayToDay": true,
+              "dayToDay": false,
               "injuredReserve": false,
               "out": false,
               "suspended": false
@@ -241,7 +241,7 @@
             "nbaTeam": "ATL",
             "position": "SF",
             "status": {
-              "dayToDay": true,
+              "dayToDay": false,
               "injuredReserve": false,
               "out": false,
               "suspended": false
@@ -264,7 +264,7 @@
       }
     },
     {
-      "lastSuccessfulSync": "2026-12-29T20:01:12Z",
+      "lastSuccessfulSync": "2026-12-30T06:38:07Z",
       "league": {
         "id": "2qe3cztxmo7x0voa",
         "name": "The Hall of Fame",
@@ -324,9 +324,9 @@
             "nbaTeam": "ORL",
             "position": "PF",
             "status": {
-              "dayToDay": false,
+              "dayToDay": true,
               "injuredReserve": false,
-              "out": true,
+              "out": false,
               "suspended": false
             }
           },
@@ -336,7 +336,7 @@
             "nbaTeam": "SA",
             "position": "C",
             "status": {
-              "dayToDay": true,
+              "dayToDay": false,
               "injuredReserve": false,
               "out": false,
               "suspended": false
@@ -455,7 +455,7 @@
       }
     },
     {
-      "lastSuccessfulSync": "2026-12-29T20:01:12Z",
+      "lastSuccessfulSync": "2026-12-30T06:38:07Z",
       "league": {
         "id": "jjv4bihwmouag1p7",
         "name": "RR16 Pau Gasol Division",
@@ -487,8 +487,8 @@
           },
           {
             "group": "active",
-            "name": "Jalen Suggs",
-            "nbaTeam": "ORL",
+            "name": "Labaron Philon",
+            "nbaTeam": "PHI",
             "position": "PG",
             "status": {
               "dayToDay": false,
@@ -501,6 +501,18 @@
             "group": "active",
             "name": "Javonte Green",
             "nbaTeam": "DET",
+            "position": "SG",
+            "status": {
+              "dayToDay": false,
+              "injuredReserve": false,
+              "out": false,
+              "suspended": false
+            }
+          },
+          {
+            "group": "active",
+            "name": "Reed Sheppard",
+            "nbaTeam": "HOU",
             "position": "SG",
             "status": {
               "dayToDay": false,
@@ -551,7 +563,7 @@
             "nbaTeam": "POR",
             "position": "C",
             "status": {
-              "dayToDay": true,
+              "dayToDay": false,
               "injuredReserve": false,
               "out": false,
               "suspended": false
@@ -559,11 +571,11 @@
           },
           {
             "group": "active",
-            "name": "Cooper Flagg",
-            "nbaTeam": "DAL",
+            "name": "Will Richard",
+            "nbaTeam": "GS",
             "position": "Flx",
             "status": {
-              "dayToDay": false,
+              "dayToDay": true,
               "injuredReserve": false,
               "out": false,
               "suspended": false
@@ -575,18 +587,6 @@
             "nbaTeam": "SA",
             "position": "PG",
             "status": {
-              "dayToDay": true,
-              "injuredReserve": false,
-              "out": false,
-              "suspended": false
-            }
-          },
-          {
-            "group": "bench",
-            "name": "Labaron Philon",
-            "nbaTeam": "PHI",
-            "position": "PG",
-            "status": {
               "dayToDay": false,
               "injuredReserve": false,
               "out": false,
@@ -595,9 +595,9 @@
           },
           {
             "group": "bench",
-            "name": "Reed Sheppard",
-            "nbaTeam": "HOU",
-            "position": "Flx",
+            "name": "Jalen Suggs",
+            "nbaTeam": "ORL",
+            "position": "PG",
             "status": {
               "dayToDay": false,
               "injuredReserve": false,
@@ -619,11 +619,11 @@
           },
           {
             "group": "bench",
-            "name": "Will Richard",
-            "nbaTeam": "GS",
+            "name": "Cooper Flagg",
+            "nbaTeam": "DAL",
             "position": "SG",
             "status": {
-              "dayToDay": true,
+              "dayToDay": false,
               "injuredReserve": false,
               "out": false,
               "suspended": false
@@ -635,7 +635,7 @@
             "nbaTeam": "ATL",
             "position": "SF",
             "status": {
-              "dayToDay": true,
+              "dayToDay": false,
               "injuredReserve": false,
               "out": false,
               "suspended": false
@@ -718,7 +718,7 @@
       }
     },
     {
-      "lastSuccessfulSync": "2026-12-29T20:01:12Z",
+      "lastSuccessfulSync": "2026-12-30T06:38:07Z",
       "league": {
         "id": "rzxjb17qmp0md8ac",
         "name": "FBI DYNASTY OG MELBOURNE",
@@ -957,7 +957,7 @@
       }
     },
     {
-      "lastSuccessfulSync": "2026-12-29T20:01:12Z",
+      "lastSuccessfulSync": "2026-12-30T06:38:07Z",
       "league": {
         "id": "a1m0ij55molu2hi5",
         "name": "FBI Dynasty - Sabonis",
@@ -1005,9 +1005,9 @@
             "nbaTeam": "MEM",
             "position": "SF",
             "status": {
-              "dayToDay": true,
+              "dayToDay": false,
               "injuredReserve": false,
-              "out": false,
+              "out": true,
               "suspended": false
             }
           },
