@@ -1,7 +1,7 @@
 {
   "leagues": [
     {
-      "lastSuccessfulSync": "2026-12-30T23:33:33Z",
+      "lastSuccessfulSync": "2026-12-31T06:32:23Z",
       "league": {
         "id": "57fwz0glmsdsmwx1",
         "name": "StephBetter Dynasty League",
@@ -97,7 +97,7 @@
             "nbaTeam": "HOU",
             "position": "C",
             "status": {
-              "dayToDay": true,
+              "dayToDay": false,
               "injuredReserve": false,
               "out": false,
               "suspended": false
@@ -121,7 +121,7 @@
             "nbaTeam": "GS",
             "position": "Flx2",
             "status": {
-              "dayToDay": false,
+              "dayToDay": true,
               "injuredReserve": false,
               "out": false,
               "suspended": false
@@ -264,7 +264,7 @@
       }
     },
     {
-      "lastSuccessfulSync": "2026-12-30T23:33:33Z",
+      "lastSuccessfulSync": "2026-12-31T06:32:23Z",
       "league": {
         "id": "2qe3cztxmo7x0voa",
         "name": "The Hall of Fame",
@@ -455,7 +455,7 @@
       }
     },
     {
-      "lastSuccessfulSync": "2026-12-30T23:33:33Z",
+      "lastSuccessfulSync": "2026-12-31T06:32:23Z",
       "league": {
         "id": "jjv4bihwmouag1p7",
         "name": "RR16 Pau Gasol Division",
@@ -475,7 +475,19 @@
         "roster": [
           {
             "group": "active",
-            "name": "Anthony Black",
+            "name": "Jordan McLaughlin",
+            "nbaTeam": "SA",
+            "position": "PG",
+            "status": {
+              "dayToDay": false,
+              "injuredReserve": false,
+              "out": false,
+              "suspended": false
+            }
+          },
+          {
+            "group": "active",
+            "name": "Jalen Suggs",
             "nbaTeam": "ORL",
             "position": "PG",
             "status": {
@@ -487,20 +499,8 @@
           },
           {
             "group": "active",
-            "name": "Labaron Philon",
-            "nbaTeam": "PHI",
-            "position": "PG",
-            "status": {
-              "dayToDay": false,
-              "injuredReserve": false,
-              "out": false,
-              "suspended": false
-            }
-          },
-          {
-            "group": "active",
-            "name": "Javonte Green",
-            "nbaTeam": "DET",
+            "name": "Anthony Black",
+            "nbaTeam": "ORL",
             "position": "SG",
             "status": {
               "dayToDay": false,
@@ -511,8 +511,8 @@
           },
           {
             "group": "active",
-            "name": "Reed Sheppard",
-            "nbaTeam": "HOU",
+            "name": "Dylan Harper",
+            "nbaTeam": "SA",
             "position": "SG",
             "status": {
               "dayToDay": false,
@@ -539,7 +539,7 @@
             "nbaTeam": "GS",
             "position": "SF",
             "status": {
-              "dayToDay": false,
+              "dayToDay": true,
               "injuredReserve": false,
               "out": false,
               "suspended": false
@@ -559,8 +559,20 @@
           },
           {
             "group": "active",
-            "name": "Donovan Clingan",
-            "nbaTeam": "POR",
+            "name": "Corey Kispert",
+            "nbaTeam": "ATL",
+            "position": "PF",
+            "status": {
+              "dayToDay": false,
+              "injuredReserve": false,
+              "out": false,
+              "suspended": false
+            }
+          },
+          {
+            "group": "active",
+            "name": "Noah Clowney",
+            "nbaTeam": "BKN",
             "position": "C",
             "status": {
               "dayToDay": false,
@@ -571,11 +583,11 @@
           },
           {
             "group": "active",
-            "name": "Will Richard",
-            "nbaTeam": "GS",
+            "name": "Nikola Jovic",
+            "nbaTeam": "MIA",
             "position": "Flx",
             "status": {
-              "dayToDay": true,
+              "dayToDay": false,
               "injuredReserve": false,
               "out": false,
               "suspended": false
@@ -583,8 +595,8 @@
           },
           {
             "group": "bench",
-            "name": "Jordan McLaughlin",
-            "nbaTeam": "SA",
+            "name": "Labaron Philon",
+            "nbaTeam": "PHI",
             "position": "PG",
             "status": {
               "dayToDay": false,
@@ -595,9 +607,9 @@
           },
           {
             "group": "bench",
-            "name": "Jalen Suggs",
-            "nbaTeam": "ORL",
-            "position": "PG",
+            "name": "Reed Sheppard",
+            "nbaTeam": "HOU",
+            "position": "Flx",
             "status": {
               "dayToDay": false,
               "injuredReserve": false,
@@ -607,8 +619,20 @@
           },
           {
             "group": "bench",
-            "name": "Dylan Harper",
-            "nbaTeam": "SA",
+            "name": "Javonte Green",
+            "nbaTeam": "DET",
+            "position": "SG",
+            "status": {
+              "dayToDay": false,
+              "injuredReserve": false,
+              "out": false,
+              "suspended": false
+            }
+          },
+          {
+            "group": "bench",
+            "name": "Will Richard",
+            "nbaTeam": "GS",
             "position": "SG",
             "status": {
               "dayToDay": false,
@@ -621,45 +645,9 @@
             "group": "bench",
             "name": "Cooper Flagg",
             "nbaTeam": "DAL",
-            "position": "SG",
-            "status": {
-              "dayToDay": true,
-              "injuredReserve": false,
-              "out": false,
-              "suspended": false
-            }
-          },
-          {
-            "group": "bench",
-            "name": "Corey Kispert",
-            "nbaTeam": "ATL",
-            "position": "SF",
-            "status": {
-              "dayToDay": false,
-              "injuredReserve": false,
-              "out": false,
-              "suspended": false
-            }
-          },
-          {
-            "group": "bench",
-            "name": "Noah Clowney",
-            "nbaTeam": "BKN",
             "position": "Flx",
             "status": {
-              "dayToDay": false,
-              "injuredReserve": false,
-              "out": false,
-              "suspended": false
-            }
-          },
-          {
-            "group": "bench",
-            "name": "Nikola Jovic",
-            "nbaTeam": "MIA",
-            "position": "PF",
-            "status": {
-              "dayToDay": false,
+              "dayToDay": true,
               "injuredReserve": false,
               "out": false,
               "suspended": false
@@ -674,6 +662,18 @@
               "dayToDay": false,
               "injuredReserve": false,
               "out": true,
+              "suspended": false
+            }
+          },
+          {
+            "group": "bench",
+            "name": "Donovan Clingan",
+            "nbaTeam": "POR",
+            "position": "Flx",
+            "status": {
+              "dayToDay": false,
+              "injuredReserve": false,
+              "out": false,
               "suspended": false
             }
           },
@@ -718,7 +718,7 @@
       }
     },
     {
-      "lastSuccessfulSync": "2026-12-30T23:33:33Z",
+      "lastSuccessfulSync": "2026-12-31T06:32:23Z",
       "league": {
         "id": "rzxjb17qmp0md8ac",
         "name": "FBI DYNASTY OG MELBOURNE",
@@ -957,7 +957,7 @@
       }
     },
     {
-      "lastSuccessfulSync": "2026-12-30T23:33:33Z",
+      "lastSuccessfulSync": "2026-12-31T06:32:23Z",
       "league": {
         "id": "a1m0ij55molu2hi5",
         "name": "FBI Dynasty - Sabonis",
@@ -1029,7 +1029,7 @@
             "nbaTeam": "HOU",
             "position": "C",
             "status": {
-              "dayToDay": true,
+              "dayToDay": false,
               "injuredReserve": false,
               "out": false,
               "suspended": false
@@ -1101,7 +1101,7 @@
             "nbaTeam": "PHI",
             "position": "SG",
             "status": {
-              "dayToDay": false,
+              "dayToDay": true,
               "injuredReserve": false,
               "out": false,
               "suspended": false
